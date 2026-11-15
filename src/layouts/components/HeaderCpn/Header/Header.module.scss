@@ -1,0 +1,39 @@
+.wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #3d3d3d;
+    height: 70px;
+
+    .navItem {
+        display: flex;
+        gap: 15px;
+    }
+
+    .actions {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding-right: 15px;
+
+        .actionsBtn {
+            display: flex;
+            gap: 10px;
+
+            .icon {
+                display: block;
+                font-size: 20px;
+                color: #fff;
+                cursor: pointer;
+
+                &:hover {
+                    color: #d6d5d5;
+                }
+            }
+        }
+    }
+}

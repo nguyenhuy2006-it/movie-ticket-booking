@@ -1,0 +1,11 @@
+.btn {
+    border: none;
+    background: transparent;
+    padding: 10px 15px;
+    color: #fff;
+    cursor: pointer;
+
+    &:hover {
+        color: #d6d5d5;
+    }
+}

@@ -1,0 +1,40 @@
+
+.wrapper {
+    height: 100%;
+    display: flex;
+    // align-items: center;
+
+    .logoText {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 18px;
+        font-weight: 700;
+        padding-left: 10px;
+        color: #fff;
+    }
+
+    .myText {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .my {
+        position: relative;
+        z-index: 2;
+        color: #000;
+    }
+
+    .logoIcon {
+        position: absolute;
+        z-index: 1;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%) rotate(-65deg);
+        color: var(--button-color);
+        font-size: 35px;
+        opacity: 0.8;
+    }
+}
