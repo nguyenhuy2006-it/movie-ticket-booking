@@ -6,8 +6,9 @@
     top: 0;
     left: 0;
     right: 0;
-    background-color: #3d3d3d;
+    background-color: transparent;
     height: 70px;
+    z-index: 9999;
 
     .navItem {
         display: flex;
