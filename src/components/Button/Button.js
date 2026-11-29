@@ -1,12 +1,11 @@
-import clsx from "clsx";
-import styles from "./Button.module.scss"
+import clsx from 'clsx';
+import styles from './Button.module.scss';
 
-
-function Button() {
-    return ( 
+function Button({ content }) {
+    return (
         <div className={clsx(styles.wrapper)}>
-            
-        </div>        
+            <div className={styles.bookingBtn}>{content}</div>
+        </div>
     );
 }
 

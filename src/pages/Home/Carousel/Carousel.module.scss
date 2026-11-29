@@ -104,70 +104,70 @@
 }
 
 // Nút đặt vé
-.bookingBtn {
-    margin-top: 15px;
-    padding: 14px 30px;
+// .bookingBtn {
+//     margin-top: 15px;
+//     padding: 14px 30px;
 
-    border: none;
-    border-radius: 6px;
+//     border: none;
+//     border-radius: 6px;
 
-    background-color: var(--button-color);
-    color: #111;
+//     background-color: var(--button-color);
+//     color: #111;
 
-    font-size: 14px;
-    font-weight: 800;
+//     font-size: 14px;
+//     font-weight: 800;
 
-    cursor: pointer;
-    transition: all 0.3s ease;
+//     cursor: pointer;
+//     transition: all 0.3s ease;
 
-    &:hover {
-        background-color: #fff;
-        transform: translateY(-3px);
-        box-shadow: 0 5px 20px rgba(234, 255, 0, 0.25);
-    }
-}
+//     &:hover {
+//         background-color: #fff;
+//         transform: translateY(-3px);
+//         box-shadow: 0 5px 20px rgba(234, 255, 0, 0.25);
+//     }
+// }
 
 // Responsive
-@media (max-width: 768px) {
-    .carousel {
-        height: 450px;
-    }
+// @media (max-width: 768px) {
+//     .carousel {
+//         height: 450px;
+//     }
 
-    .content {
-        left: 5%;
-        width: 85%;
+//     .content {
+//         left: 5%;
+//         width: 85%;
 
-        h1 {
-            font-size: 30px;
-        }
-    }
+//         h1 {
+//             font-size: 30px;
+//         }
+//     }
 
-    .description {
-        font-size: 14px;
-    }
-}
+//     .description {
+//         font-size: 14px;
+//     }
+// }
 
-@media (max-width: 480px) {
-    .carousel {
-        height: 400px;
-    }
+// @media (max-width: 480px) {
+//     .carousel {
+//         height: 400px;
+//     }
 
-    .content {
-        h1 {
-            font-size: 24px;
-        }
-    }
+//     .content {
+//         h1 {
+//             font-size: 24px;
+//         }
+//     }
 
-    .information {
-        gap: 10px;
-        font-size: 12px;
+//     .information {
+//         gap: 10px;
+//         font-size: 12px;
 
-        span:not(:first-child) {
-            padding-left: 10px;
-        }
-    }
+//         span:not(:first-child) {
+//             padding-left: 10px;
+//         }
+//     }
 
-    .bookingBtn {
-        padding: 12px 22px;
-    }
-}
+//     .bookingBtn {
+//         padding: 12px 22px;
+//     }
+// }

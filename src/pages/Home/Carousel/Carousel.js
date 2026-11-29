@@ -2,6 +2,7 @@ import clsx from "clsx";
 import styles from "./Carousel.module.scss";
 
 import testBanner from '~/assets/testBanner.jpg'
+import Button from "~/components/Button/Button";
 
 function Carousel() {
     return (
@@ -24,9 +25,7 @@ function Carousel() {
                         <span>Movie duration</span>
                     </div>
 
-                    <button className={clsx(styles.bookingBtn)}>
-                        Đặt vé ngay
-                    </button>
+                    <Button content={"Đặt vé ngay"}/>
                 </div>
             </div>
         </div>

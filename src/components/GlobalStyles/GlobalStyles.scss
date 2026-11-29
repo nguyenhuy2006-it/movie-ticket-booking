@@ -1,12 +1,19 @@
 @import 'normalize.css';
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: 'JetBrains Mono', monospace;
 }
+
+// body {
+//     font-family: 'JetBrains Mono', monospace;
+// }
 
 :root {
     --primary-color: #2f2e2e;
     --button-color: rgb(255, 255, 79);
+    --des-color: rgb(253, 253, 96);
 }
