@@ -1,10 +1,10 @@
 import clsx from 'clsx';
 import styles from './Button.module.scss';
 
-function Button({ content }) {
+function Button({ content, size="medium" }) {
     return (
         <div className={clsx(styles.wrapper)}>
-            <div className={styles.bookingBtn}>{content}</div>
+            <button className={clsx(styles.bookingBtn, styles[size])}>{content}</button>
         </div>
     );
 }

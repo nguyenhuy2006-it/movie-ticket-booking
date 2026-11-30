@@ -33,7 +33,13 @@
             font-size: 13px;
             padding: 3px 0 10px 0;
             color: var(--des-color);
-            margin-bottom: 30px;
+            margin-bottom: 18px;
+        }
+
+        .action {
+            display: flex;
+            align-items: center;
+            gap: 5px;
         }
     }
 }

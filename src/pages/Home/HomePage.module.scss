@@ -2,4 +2,14 @@
     background-color: var(--primary-color);
     min-height: 700px;
     width: 100vw;
+
+    .wrapperMovies {
+        width: 100%;
+        padding: 40px 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        row-gap: 30px;
+        column-gap: 40px;
+    }
 }
