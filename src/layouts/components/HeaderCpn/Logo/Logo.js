@@ -1,10 +1,10 @@
 import clsx from 'clsx';
-import styles from './Logo.module.scss'
+import styles from './Logo.module.scss';
 
 import '@fortawesome/fontawesome-free/css/all.min.css';
 
 function Logo() {
-    return ( 
+    return (
         <div className={clsx(styles.wrapper)}>
             <div className={clsx(styles.logoText)}>
                 <span>Book</span>

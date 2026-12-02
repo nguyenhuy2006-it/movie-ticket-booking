@@ -27,10 +27,10 @@ function Header() {
             <div className={clsx(styles.actions)}>
                 <Search />
                 <div className={clsx(styles.actionsBtn)}>
-                    <Tippy content="notification">
+                    <Tippy content="Thông báo">
                         <i className={clsx(styles.icon, "fa-solid fa-bell")}></i>
                     </Tippy>
-                    <Tippy content="user">
+                    <Tippy content="Thông tin cá nhân">
                         <i className={clsx(styles.icon, "fa-regular fa-circle-user")}></i>
                     </Tippy>
                 </div>
