@@ -14,6 +14,45 @@
 
 :root {
     --primary-color: #2f2e2e;
-    --button-color: rgb(255, 255, 79);
-    --des-color: rgb(253, 253, 96);
+    --button-color: rgb(255, 255, 79); // <=> #ffff4f
+    --des-color: rgb(253, 253, 96); // <=> #fdfd60
+
+    --size-medium-btn-booking-width: 150px;
+    --size-medium-btn-booking-height: 50px;
+
+    // Background
+    --bg-primary: #2f2e2e;
+    --bg-secondary: #252424;
+    --bg-card: #383737;
+    --bg-card-hover: #424040;
+    --bg-input: #333232;
+
+    // Border
+    --border-color: #555252;
+    --border-primary: #ffff4f;
+
+    // Primary - Yellow
+    --primary-color: #ffff4f;
+    --primary-light: #fdfd60;
+    --primary-dark: #e6e62e;
+    --primary-hover: #ffff80;
+
+    // Text
+    --text-primary: #ffffff;
+    --text-secondary: #c4c2c2;
+    --text-description: #a5a2a2;
+    --text-disabled: #686565;
+    --text-on-primary: #2f2e2e;
+
+    // Seat status
+    --seat-selected: #ffff4f;
+    --seat-available: #555252;
+    --seat-booked: #252424;
+    --seat-hover: #fdfd60;
+
+    // Glow effects
+    --glow-strong: rgba(255, 255, 79, 0.35);
+    --glow-medium: rgba(255, 255, 79, 0.2);
+    --glow-light: rgba(255, 255, 79, 0.1);
+    --glow-hover: rgba(253, 253, 96, 0.25);
 }
