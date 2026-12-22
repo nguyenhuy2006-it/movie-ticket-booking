@@ -1,13 +1,19 @@
-import styles from './ScheduleBtn.module.scss'
+import { useState } from 'react';
+import styles from './ScheduleBtn.module.scss';
+import clsx from 'clsx';
 
+function ShcheduleButton({ day, dateSelected }) {
+    const [btnSelected, setBtnSelected] = useState(false);
 
+    const handleClickActive = () => {
+        setBtnSelected((prev) => !prev);
+    };
 
-function ShcheduleButton() {
-    return ( 
-        <div className={styles.wrapper}>
-            <button className={styles.btn}>
-                <span className={styles.day}>Mon</span>
-                <span className={styles.dateBooking}>12</span>
+    return (
+        <div className={clsx(styles.wrapper, { [styles.active]: btnSelected })}>
+            <button className={styles.btn} onClick={handleClickActive}>
+                <span className={styles.day}>{day}</span>
+                <span className={styles.dateSelected}>{dateSelected}</span>
             </button>
         </div>
     );

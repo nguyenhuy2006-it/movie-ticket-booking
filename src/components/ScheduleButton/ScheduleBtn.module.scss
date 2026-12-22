@@ -1,43 +1,19 @@
-// .wrapper {
-//     border: 0.6px solid var(--button-color);
-//     border-radius: 10px;
-//     width: var(--size-medium-btn-booking-width);
-//     height: var(--size-medium-btn-booking-height);
-
-//     .btn {
-//         height: 100%;
-//         width: 100%;
-//         background: none;
-//         border: none;
-//         outline: none;
-//         cursor: pointer;
-//         display: flex;
-//         flex-direction: column;
-//         align-items: center;
-//         justify-content: center;
-
-//         .day {
-//             font-size: 12px;
-//             opacity: 0.8;
-//         }
-
-//         .dateBooking {
-//             font-size: 20px;
-//             font-weight: bold;
-//         }
-//     }
-// }
-
 .wrapper {
-    border: 0.6px solid var(--button-color);
+    border: 0.6px solid var(--border-color);
     border-radius: 10px;
-    background-color: #30302E;
+    background-color: var(--bg-card);
     width: var(--size-medium-btn-booking-width);
     height: var(--size-medium-btn-booking-height);
+    transition: border-color 0.3s ease;
+
+    &:hover {
+        border-color: var(--primary-hover);
+    }
 
     .btn {
         position: relative;
         overflow: hidden;
+        color: var(--text-primary);
 
         height: 100%;
         width: 100%;
@@ -51,30 +27,8 @@
         align-items: center;
         justify-content: center;
 
-        // Hiệu ứng ánh sáng ở giữa
-        &::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-
-            background: radial-gradient(
-                ellipse at 50% 65%,
-                rgba(255, 220, 80, 0.2),
-                rgba(255, 220, 80, 0.08) 45%,
-                transparent 75%
-            );
-
-            clip-path: polygon(38% 0, 62% 0, 100% 100%, 0 100%);
-            opacity: 0;
-            transition: opacity 0.25s ease;
-        }
-
-        &:active::before {
-            opacity: 1;
-        }
-
         .day,
-        .dateBooking {
+        .dateSelected {
             position: relative;
             z-index: 1;
         }
@@ -84,9 +38,17 @@
             opacity: 0.8;
         }
 
-        .dateBooking {
+        .dateSelected {
             font-size: 20px;
             font-weight: bold;
+        }
+    }
+
+    &.active {
+        background-color: var(--primary-color);
+
+        .btn {
+            color: var(--text-on-primary);
         }
     }
 }

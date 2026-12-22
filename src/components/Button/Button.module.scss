@@ -9,7 +9,7 @@
     border: none;
     border-radius: 6px;
 
-    background-color: var(--button-color);
+    background-color: var(--primary-color);
     color: #111;
 
     font-size: 14px;
@@ -31,6 +31,6 @@
     color: #fff;
 
     &:hover {
-        color: var(--des-color);
+        color: var(--primary-light);
     }
 }
