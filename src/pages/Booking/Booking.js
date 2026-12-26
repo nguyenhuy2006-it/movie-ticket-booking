@@ -1,14 +1,19 @@
 import ShcheduleButton from '~/components/ScheduleButton/ScheduleButton';
 import styles from './Booking.module.scss';
+import clsx from 'clsx';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faCalendarDays, faCaretLeft, faCaretRight, faClock } from '@fortawesome/free-solid-svg-icons';
 import moviePoster from '~/assets/testBanner.jpg';
-import { useState } from 'react';
+import { useContext, useState } from 'react';
+import { authContext } from '~/security/Security';
 
 const weekDays = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
 const dateSelected = 21;
 
 function Booking() {
+    const num = useContext(authContext);
+    console.log(num);
+
     const [isActive, setIsActive] = useState(0);
 
     const handleClickActive = (index) => {
@@ -110,7 +115,7 @@ function Booking() {
                                 <span className={styles.aisle} />
                                 <button className={styles.seat}>A5</button>
                                 <button className={styles.seat}>A6</button>
-                                <button className={`${styles.seat} ${styles.seatBooked}`} disabled>
+                                <button className={clsx(styles.seat, styles.seatBooked)} disabled>
                                     A7
                                 </button>
                                 <button className={styles.seat}>A8</button>
@@ -121,7 +126,7 @@ function Booking() {
                                 <button className={styles.seat}>B1</button>
                                 <button className={styles.seat}>B2</button>
                                 <button className={styles.seat}>B3</button>
-                                <button className={`${styles.seat} ${styles.seatSelected}`}>B4</button>
+                                <button className={clsx(styles.seat, styles.seatSelected)}>B4</button>
                                 <span className={styles.aisle} />
                                 <button className={styles.seat}>B5</button>
                                 <button className={styles.seat}>B6</button>

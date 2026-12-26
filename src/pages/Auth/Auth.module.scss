@@ -272,15 +272,20 @@
     text-align: center;
     font-size: 13px;
 
-    a {
+    button {
         color: #f5d000;
         font-weight: 600;
-        text-decoration: none;
-
-        &:hover {
-            text-decoration: underline;
-        }
+        outline: none;
+        border: none;
+        background-color: transparent;
+        padding: 0 10px;
+        cursor: pointer;
     }
+}
+
+.errorMessage {
+    font-size: 13px;
+    color: var(--primary-color);
 }
 
 @media (max-width: 1000px) {

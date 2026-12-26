@@ -1,32 +1,36 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
 import Home from './pages/Home/Home';
-import Error from './pages/Error/Error';
-import Payment from './pages/Payment/Payment';
-import DefaultLayout from './layouts/DefaultLayout/DefaultLayout';
 import Auth from './pages/Auth/Auth';
+import Error from './pages/Error/Error';
+import Security, { authContext } from './security/Security';
+import Payment from './pages/Payment/Payment';
 import Booking from './pages/Booking/Booking';
+import DefaultLayout from './layouts/DefaultLayout/DefaultLayout';
+import { useContext } from 'react';
 
 function App() {
     return (
-        <BrowserRouter>
-            <div className="App">
-                <Routes>
-                    <Route path="/Thanh-toan" element={<Payment />} />
-                    <Route path="/login" element={<Auth />} />
-                    <Route path="/booking" element={<Booking />} />
-                    <Route
-                        path="/"
-                        element={
-                            <DefaultLayout>
-                                <Home />
-                            </DefaultLayout>
-                        }
-                    />
-                    <Route path="*" element={<Error />} />
-                </Routes>
-            </div>
-        </BrowserRouter>
+        <div className="App">
+            <Security>
+                <BrowserRouter>
+                    <Routes>
+                        <Route path="/Thanh-toan" element={<Payment />} />
+                        <Route path="/login" element={<Auth />} />
+                        <Route path="/booking" element={<Booking />} />
+                        <Route
+                            path="/"
+                            element={
+                                <DefaultLayout>
+                                    <Home />
+                                </DefaultLayout>
+                            }
+                        />
+                        <Route path="*" element={<Error />} />
+                    </Routes>
+                </BrowserRouter>
+            </Security>
+        </div>
     );
 }
 
